@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with desktop editor (bloated sample icon) -->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+  xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+  width="24px"
+  height="24px"
+  viewBox="0 0 24 24"
+  data-editor="sample-export"
+>
+  <metadata id="metadata-1">
+    <title>Layer Stack Icon</title>
+    <desc>Unoptimized vector markup with editor metadata and redundant precision</desc>
+  </metadata>
+  <defs id="unused-defs-1" />
+  <g id="empty-layer-1" inkscape:groupmode="layer" />
+  <g id="layer-main" fill="none" stroke="#0f172a" stroke-width="1.80000" stroke-linecap="round" stroke-linejoin="round">
+    <path id="p1" d="M 12.00000 3.00000 L 3.00000 8.00000 L 12.00000 13.00000 L 21.00000 8.00000 L 12.00000 3.00000 Z" />
+    <path id="p2" d="M 3.00000 12.00000 L 12.00000 17.00000 L 21.00000 12.00000" />
+    <path id="p3" d="M 3.00000 16.00000 L 12.00000 21.00000 L 21.00000 16.00000" />
+  </g>
+</svg>
